@@ -1,6 +1,6 @@
 {
   "name": "bkit",
-  "version": "2.1.41",
+  "version": "2.1.42",
   "displayName": "bkit — AI Native Development OS",
   "description": "A Claude Code plugin that verifies AI-generated code against its own design specs.",
   "author": {
