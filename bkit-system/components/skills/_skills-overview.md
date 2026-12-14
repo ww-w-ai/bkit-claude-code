@@ -1,6 +1,8 @@
 # Skills Overview
 
 > 44 Skills defined in bkit (v2.1.13)
+> **v2.1.42** — The phase-5 design system skill now pins shadcn to 4.23.0. The skill count remains 44.
+>
 > **v2.1.41**: PDCA state release — skill count unchanged (44). Two skill definitions changed. `pdca` confirms matchRate with `/pdca status` instead of hand-writing it (hand-writing stays as the fallback), and `iterate` re-runs gap-detector from the main session after each `pdca-iterator` cycle. `plan-plus` creates the `[Plan] {feature}` Task and writes `phase: "plan"` itself, since the Stop handler it relied on never ran. No trigger change. CC recommended: v2.1.220.
 >
 > **v2.1.40**: Method release — skill count unchanged (44). Two skill definitions changed. `plan-plus` gained Phase 1.5 Premise Challenge (up to four forcing questions, routed by feature type, skipped for bug fixes, closing on a numbered list of premises the user confirms), a Phase 3 scope mode (Expand / Selective / Hold / Reduce) chosen before the YAGNI review, and a Phase 4 failure map; `qa-phase` documents the diff-aware scope, the exploratory pass and the Health Score that `agents/qa-lead.md` specifies in full. No trigger change. The QA gate is untouched: `qaPassRate`, critical count and runtime error count still decide the verdict, so the Health Score cannot turn a passing project red. Adapted from gstack (MIT); attribution in `NOTICE`. CC recommended: v2.1.220.

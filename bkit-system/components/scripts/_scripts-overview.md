@@ -2,6 +2,8 @@
 
 > 51 Node.js Scripts used by bkit hooks (v2.1.13)
 >
+> **v2.1.42** — The shadcn CLI pin requires no script changes.
+>
 > **v2.1.41**: PDCA state release — top-level scripts 63 → 59 (`git ls-tree --name-only HEAD scripts/`). Removed `pdca-skill-stop.js`, `plan-plus-stop.js`, `gap-detector-stop.js` and `iterator-stop.js`: each returned on its first line whenever `unified-stop.js` required it, so their bodies never ran. `unified-stop.js` moves a phase only on the check/qa gate verdict or a pending QA retry; `subagent-stop-handler.js` records matchRate from the gap-detector report; `analysis-stop.js` no longer copies status into M1. The hook live-run evidence was re-recorded because the version bump edited `hooks/hooks.json` (23 pass, 0 fail). CC recommended: v2.1.220.
 >
 > **v2.1.40**: Method release — script count unchanged (62 top-level `scripts/*.js`). No script added, removed or edited: this release changes prompt and template text only (`skills/plan-plus`, `skills/qa-phase`, `agents/qa-lead.md`, `agents/security-architect.md`, two templates). The hook live-run evidence in `test/contract/host-integration/last-live-run.json` was re-recorded against Claude Code 2.1.282 because the version bump edited `hooks/hooks.json`; observed events and tool coverage are identical to the v2.1.39 recording. CC recommended: v2.1.220.
